@@ -4,21 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Página não encontrada — Gun Frenzy</title>
-  <link rel="icon" href="assets/favicon.png">
+  <link rel="icon" href="assets/mark.svg?v=t1" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow+Semi+Condensed:wght@400;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
   <style>
     :root { color-scheme: dark; }
-    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #0b0c0f; color: #fff;
-      font: 16px/1.5 system-ui, sans-serif; text-align: center; padding: 24px; }
-    a { color: #fff; }
-    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: .08em; }
-    h1 { font-size: clamp(56px, 14vw, 120px); margin: 24px 0 8px; }
-    p { color: rgba(255,255,255,.6); margin: 0 0 24px; }
-    .back { border: 1px solid rgba(255,255,255,.25); border-radius: 6px; padding: 10px 18px; text-decoration: none; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #0d1514; color: #edf5ef;
+      font: 17px/1.5 'Barlow Semi Condensed', 'Arial Narrow', sans-serif; text-align: center; padding: 24px; }
+    a { color: inherit; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; text-transform: uppercase;
+      font: italic 900 30px/1 'Big Shoulders Display', Impact, sans-serif; letter-spacing: .02em; }
+    .brand b { color: #e8843a; }
+    .brand svg { width: 1.25em; height: 1.25em; }
+    h1 { font: italic 900 clamp(88px, 20vw, 160px)/.88 'Big Shoulders Display', Impact, sans-serif; margin: 32px 0 12px; }
+    p { color: #9fb7ae; margin: 0 0 28px; }
+    .back { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; text-decoration: none;
+      font-weight: 700; font-size: 16px; letter-spacing: .06em; text-transform: uppercase; border: 1px solid rgba(200,240,228,.24);
+      clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 7px 100%, 0 calc(100% - 7px)); }
+    .back:hover { background: rgba(237,245,239,.07); }
+    :focus-visible { outline: 2px solid #3fd6b8; outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="44" height="44"><span>GUN<b>FRENZY</b></span></a>
+    <a class="brand" href="index.html"><svg class="gf-logo" viewBox="0 0 48 48" aria-hidden="true"><polygon fill="#e8843a" points="12,3 47,3 36,45 1,45"/><path fill="#1d0c00" d="M13 15h17l8 9-8 9H13l4-9z"/><polygon fill="#3fd6b8" points="9,37 31,37 30,41 8,41"/></svg><span>GUN<b>FRENZY</b></span></a>
     <h1>404</h1>
     <p>Essa área da arena não existe.</p>
     <a class="back" href="index.html">← Voltar ao site</a>
