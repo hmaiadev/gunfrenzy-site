@@ -91,8 +91,11 @@ p { margin: 0 0 1em; }
   position: relative; min-height: min(100svh, 860px); display: flex; align-items: flex-end;
   padding: 0 var(--gutter) clamp(48px, 9vh, 96px); overflow: hidden; isolation: isolate;
 }
-.hero-art { position: absolute; inset: 0; z-index: -2; }
+.hero-art { position: absolute; inset: 0; z-index: -2; display: block; }
 .hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: 64% 30%; }
+/* animated backdrop (js/backdrop.js, port of the game's M_MenuBackdropFX); the still image stays as the fallback */
+.hero-fx { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hero-art.fx-on img { visibility: hidden; }
 .hero-shade {
   position: absolute; inset: 0; z-index: -1; background:
     linear-gradient(90deg, rgba(12, 20, 18, .94) 18%, rgba(12, 20, 18, .55) 40%, transparent 62%),
@@ -214,6 +217,13 @@ section { scroll-margin-top: calc(var(--nav-h) + 8px); }
 }
 
 /* ---------- RESPONSIVE ---------- */
+@media (max-width: 1100px) and (min-width: 761px) {
+  /* narrower screens: keep the copy on the art's dark sky, the mech and the crew stay on the right */
+  .hero-art img { object-position: 42% 30%; }
+  .hero-shade { background:
+    linear-gradient(90deg, rgba(12, 20, 18, .94) 22%, rgba(12, 20, 18, .6) 50%, transparent 75%),
+    linear-gradient(0deg, var(--gf-bg) 0%, rgba(12, 20, 18, 0) 34%); }
+}
 @media (max-width: 1000px) {
   .shots { grid-template-columns: repeat(2, 1fr); }
 }
