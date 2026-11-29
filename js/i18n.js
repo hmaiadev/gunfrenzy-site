@@ -1,6 +1,6 @@
-/* Gun Frenzy — i18n (EN default, PT-BR, ES, ZH, JA). Sem dependências.
+/* Gun Frenzy — i18n (EN default, PT-BR, ES, FR, DE, ZH, JA: same order as the game). Sem dependências.
    Uso: elemento com data-i18n="chave". data-i18n-attr="content" altera atributo.
-   Idioma: ?lang=pt|es|zh|ja|en ou localStorage.gf_lang. */
+   Idioma: ?lang=en|pt|es|fr|de|zh|ja ou localStorage.gf_lang. */
 (function () {
   'use strict';
 
@@ -179,6 +179,40 @@
       up_empty_b: 'Aún no hay builds registradas.', up_empty_v: 'Aún no hay versiones registradas.', up_back: 'Inicio'
     },
 
+    fr: {
+      meta_title: 'Gun Frenzy — jeu de tir en arène 2D multijoueur',
+      meta_desc: 'Gun Frenzy est un jeu de tir en arène 2D multijoueur : déplacements explosifs, vrais projectiles et parties rapides. En développement sur Unreal Engine 5.8.',
+      lang_aria: 'Langue',
+      nav_gameplay: 'Gameplay',
+      hero_kicker: 'En développement · PC',
+      hero_title: 'Entrez dans l’arène.<br><em>Devenez une légende.</em>',
+      hero_lede: 'Un jeu de tir en arène 2D multijoueur où chaque saut, chaque salto et chaque tir compte. Déplacements explosifs, vrais projectiles et parties rapides contre des joueurs et des bots.',
+      gp_eyebrow: 'Gameplay', gp_title: 'En direct de l’arène', gp_trailer: 'Bande-annonce en préparation',
+      gp_shot: 'Capture',
+      pt_eyebrow: 'Playtest', pt_title: 'Participez aux tests',
+      pt_text: 'Sur PC Windows, gratuit pendant les tests. Téléchargez le launcher, placez-le dans son propre dossier et ouvrez-le : il installe le jeu et le garde à jour.',
+      pt_btn: 'Rejoindre Discord',
+      dl_btn: 'Télécharger pour Windows',
+      foot_note: 'Jeu en développement. Tout le contenu peut encore changer.',
+      foot_rights: '© 2026 Gun Frenzy', foot_discord: 'Discord'
+    },
+    de: {
+      meta_title: 'Gun Frenzy — 2D-Multiplayer-Arena-Shooter',
+      meta_desc: 'Gun Frenzy ist ein 2D-Multiplayer-Arena-Shooter mit explosiver Bewegung, echten Projektilen und schnellen Matches. In Entwicklung mit Unreal Engine 5.8.',
+      lang_aria: 'Sprache',
+      nav_gameplay: 'Gameplay',
+      hero_kicker: 'In Entwicklung · PC',
+      hero_title: 'Betritt die Arena.<br><em>Werde zur Legende.</em>',
+      hero_lede: 'Ein 2D-Multiplayer-Arena-Shooter, in dem jeder Sprung, jeder Salto und jeder Schuss zählt. Explosive Bewegung, echte Projektile und schnelle Matches gegen Spieler und Bots.',
+      gp_eyebrow: 'Gameplay', gp_title: 'Direkt aus der Arena', gp_trailer: 'Trailer in Arbeit',
+      gp_shot: 'Screenshot',
+      pt_eyebrow: 'Playtest', pt_title: 'Werde Playtester',
+      pt_text: 'Für Windows-PC, während der Tests kostenlos. Lade den Launcher herunter, lege ihn in einen eigenen Ordner und öffne ihn: Er installiert das Spiel und hält es aktuell.',
+      pt_btn: 'Discord beitreten',
+      dl_btn: 'Für Windows herunterladen',
+      foot_note: 'Spiel in Entwicklung. Alle Inhalte können sich noch ändern.',
+      foot_rights: '© 2026 Gun Frenzy', foot_discord: 'Discord'
+    },
     zh: {
       meta_title: 'Gun Frenzy — 2D 多人竞技射击游戏',
       meta_desc: 'Gun Frenzy 是一款 2D 多人竞技射击游戏，拥有爆炸性的移动、真实弹道射击和快节奏对局。使用虚幻引擎 5.8 开发中。',
@@ -226,7 +260,7 @@
     }
   };
 
-  var SUPPORTED = ['en', 'pt', 'es', 'zh', 'ja'];
+  var SUPPORTED = ['en', 'pt', 'es', 'fr', 'de', 'zh', 'ja'];
   var params = new URLSearchParams(window.location.search);
   var stored = null;
   try { stored = localStorage.getItem('gf_lang'); } catch (e) { /* modo privado */ }
