@@ -1,11 +1,11 @@
-// Gun Frenzy landing: fills gameplay slots when media files exist and animates stat bars.
+// FRAGVOLT landing: fills gameplay slots when media files exist and animates stat bars.
 (function () {
   'use strict';
 
   // Screenshots: drop files named shot-1.jpg ... shot-4.jpg into public/assets/gameplay/.
   document.querySelectorAll('.shot[data-src]').forEach(function (slot) {
     var img = new Image();
-    img.alt = 'Captura de gameplay de Gun Frenzy';
+    img.alt = 'Captura de gameplay de FRAGVOLT';
     img.loading = 'lazy';
     img.onload = function () { slot.innerHTML = ''; slot.appendChild(img); };
     img.src = slot.getAttribute('data-src');

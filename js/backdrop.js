@@ -1,4 +1,4 @@
-// Gun Frenzy landing: animated hero backdrop, a WebGL2 port of the game's main menu material
+// FRAGVOLT landing: animated hero backdrop, a WebGL2 port of the game's main menu material
 // (M_MenuBackdropFX, Tools/setup_menu_backdrop_fx.py): heat haze, glow pulse, smoke, fire light, rising embers,
 // glitch bursts (slices + RGB split), vignette and grain over the key art. Same layer values as MI_MenuBackdropFX.
 // Falls back to the static <picture> when WebGL2 is missing or the user prefers reduced motion.

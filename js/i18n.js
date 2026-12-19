@@ -1,4 +1,4 @@
-/* Gun Frenzy — i18n (EN default, PT-BR, ES, FR, DE, ZH, JA: same order as the game). Sem dependências.
+/* FRAGVOLT — i18n (EN default, PT-BR, ES, FR, DE, ZH, JA: same order as the game). Sem dependências.
    Uso: elemento com data-i18n="chave". data-i18n-attr="content" altera atributo.
    Idioma: ?lang=en|pt|es|fr|de|zh|ja ou localStorage.gf_lang. */
 (function () {
@@ -6,8 +6,8 @@
 
   var I18N = {
     en: {
-      meta_title: 'Gun Frenzy — 2D multiplayer arena shooter',
-      meta_desc: 'Gun Frenzy is a 2D multiplayer arena shooter with explosive movement, real projectile gunplay and fast matches. In development on Unreal Engine 5.8.',
+      meta_title: 'FRAGVOLT — 2D multiplayer arena shooter',
+      meta_desc: 'FRAGVOLT is a 2D multiplayer arena shooter with explosive movement, real projectile gunplay and fast matches. In development on Unreal Engine 5.8.',
       lang_aria: 'Language',
       nav_game: 'The game', nav_mech: 'Mechanics', nav_arsenal: 'Arsenal', nav_gameplay: 'Gameplay', nav_status: 'Status', nav_updates: 'Updates', nav_playtest: 'Playtest',
       hero_kicker: 'In development · PC',
@@ -18,7 +18,7 @@
       p2t: 'Real gunplay', p2d: 'Every bullet is a physical projectile with speed, recoil and spread. Aim freely in 360° with mouse or stick.',
       p3t: 'Online arena', p3d: 'Authoritative server, scoreboard with flags and bots with different personalities filling the match.',
       about_eyebrow: 'The game', about_title: 'Side-view action, nonstop combat',
-      about_p1: 'Gun Frenzy puts every fighter on the same battle plane, seen from the side, in 3D arenas with a perspective camera. Reading the fight is as simple as a 2D classic — left, right, up — but the action has the depth and weight of a modern shooter.',
+      about_p1: 'FRAGVOLT puts every fighter on the same battle plane, seen from the side, in 3D arenas with a perspective camera. Reading the fight is as simple as a 2D classic — left, right, up — but the action has the depth and weight of a modern shooter.',
       about_p2: 'Inspired by Soldat and Worms Rumble, the focus is the fast duel: reach the ammo first, gain height, read your opponent and land the shot mid-air.',
       f_genre: 'Genre', f_genre_v: '2D multiplayer arena shooter',
       f_platform: 'Platform', f_platform_v: 'PC (Windows)',
@@ -55,8 +55,8 @@
       pt_btn: 'Join Discord',
       dl_btn: 'Download for Windows', dl_note: 'If Windows shows a warning, click More info and then Run anyway. The launcher is not signed yet.',
       foot_note: 'Game in development. All content subject to change.',
-      foot_rights: '© 2026 Gun Frenzy', foot_updates: 'Updates', foot_discord: 'Discord',
-      up_title: 'Updates — Gun Frenzy', up_h1: 'What changed in the arena',
+      foot_rights: '© 2026 FRAGVOLT', foot_updates: 'Updates', foot_discord: 'Discord',
+      up_title: 'Updates — FRAGVOLT', up_h1: 'What changed in the arena',
       up_intro: 'What was added and fixed, in plain language. Want to test before everyone else?',
       up_builds: 'Latest builds', up_log: 'Development log', up_validation: 'Validation:',
       up_note: 'Only the latest updates are listed here. Technical details stay with the development team.', up_empty: 'No updates yet. Check back soon.',
@@ -64,8 +64,8 @@
     },
 
     pt: {
-      meta_title: 'Gun Frenzy — Arena shooter multiplayer 2D',
-      meta_desc: 'Gun Frenzy é um arena shooter multiplayer em 2D com movimento explosivo, tiroteio com projéteis reais e partidas rápidas. Em desenvolvimento na Unreal Engine 5.8.',
+      meta_title: 'FRAGVOLT — Arena shooter multiplayer 2D',
+      meta_desc: 'FRAGVOLT é um arena shooter multiplayer em 2D com movimento explosivo, tiroteio com projéteis reais e partidas rápidas. Em desenvolvimento na Unreal Engine 5.8.',
       lang_aria: 'Idioma',
       nav_game: 'O jogo', nav_mech: 'Mecânicas', nav_arsenal: 'Arsenal', nav_gameplay: 'Gameplay', nav_status: 'Status', nav_updates: 'Updates', nav_playtest: 'Playtest',
       hero_kicker: 'Em desenvolvimento · PC',
@@ -76,7 +76,7 @@
       p2t: 'Tiroteio de verdade', p2d: 'Cada bala é um projétil físico com velocidade, recuo e dispersão. Mire livremente em 360° com o mouse ou o analógico.',
       p3t: 'Arena online', p3d: 'Servidor autoritativo, placar com bandeiras e bots com personalidades diferentes completando a partida.',
       about_eyebrow: 'O jogo', about_title: 'Ação lateral, combate sem pausa',
-      about_p1: 'Gun Frenzy coloca todos os combatentes num mesmo plano de batalha, visto de lado, em cenários 3D com câmera em perspectiva. A leitura é simples como num clássico 2D — esquerda, direita, cima — mas a ação tem a profundidade e o peso de um shooter moderno.',
+      about_p1: 'FRAGVOLT coloca todos os combatentes num mesmo plano de batalha, visto de lado, em cenários 3D com câmera em perspectiva. A leitura é simples como num clássico 2D — esquerda, direita, cima — mas a ação tem a profundidade e o peso de um shooter moderno.',
       about_p2: 'Inspirado em Soldat e Worms Rumble, o foco é o duelo rápido: chegar primeiro na munição, ganhar altura, ler o movimento do adversário e acertar o tiro no ar.',
       f_genre: 'Gênero', f_genre_v: 'Arena shooter multiplayer 2D',
       f_platform: 'Plataforma', f_platform_v: 'PC (Windows)',
@@ -113,8 +113,8 @@
       pt_btn: 'Entrar no Discord',
       dl_btn: 'Baixar para Windows', dl_note: 'Se o Windows mostrar um aviso, clique em Mais informações e depois em Executar assim mesmo. O launcher ainda não tem assinatura.',
       foot_note: 'Jogo em desenvolvimento. Todo conteúdo sujeito a mudanças.',
-      foot_rights: '© 2026 Gun Frenzy', foot_updates: 'Updates', foot_discord: 'Discord',
-      up_title: 'Updates — Gun Frenzy', up_h1: 'O que mudou na arena',
+      foot_rights: '© 2026 FRAGVOLT', foot_updates: 'Updates', foot_discord: 'Discord',
+      up_title: 'Updates — FRAGVOLT', up_h1: 'O que mudou na arena',
       up_intro: 'O que foi adicionado e corrigido, em linguagem simples. Quer testar antes de todo mundo?',
       up_builds: 'Últimas builds', up_log: 'Diário de desenvolvimento', up_validation: 'Validação:',
       up_note: 'Só as atualizações mais recentes aparecem aqui. Os detalhes técnicos ficam com a equipe.', up_empty: 'Nenhuma atualização ainda. Volte em breve.',
@@ -122,8 +122,8 @@
     },
 
     es: {
-      meta_title: 'Gun Frenzy — Arena shooter multijugador 2D',
-      meta_desc: 'Gun Frenzy es un arena shooter multijugador en 2D con movimiento explosivo, disparos con proyectiles reales y partidas rápidas. En desarrollo en Unreal Engine 5.8.',
+      meta_title: 'FRAGVOLT — Arena shooter multijugador 2D',
+      meta_desc: 'FRAGVOLT es un arena shooter multijugador en 2D con movimiento explosivo, disparos con proyectiles reales y partidas rápidas. En desarrollo en Unreal Engine 5.8.',
       lang_aria: 'Idioma',
       nav_game: 'El juego', nav_mech: 'Mecánicas', nav_arsenal: 'Arsenal', nav_gameplay: 'Gameplay', nav_status: 'Estado', nav_updates: 'Novedades', nav_playtest: 'Playtest',
       hero_kicker: 'En desarrollo · PC',
@@ -134,7 +134,7 @@
       p2t: 'Disparos de verdad', p2d: 'Cada bala es un proyectil físico con velocidad, retroceso y dispersión. Apunta libremente en 360° con el mouse o el stick.',
       p3t: 'Arena online', p3d: 'Servidor autoritativo, marcador con banderas y bots con personalidades distintas completando la partida.',
       about_eyebrow: 'El juego', about_title: 'Acción lateral, combate sin pausa',
-      about_p1: 'Gun Frenzy pone a todos los combatientes en el mismo plano de batalla, visto de lado, en escenarios 3D con cámara en perspectiva. La lectura es simple como un clásico 2D — izquierda, derecha, arriba — pero la acción tiene la profundidad y el peso de un shooter moderno.',
+      about_p1: 'FRAGVOLT pone a todos los combatientes en el mismo plano de batalla, visto de lado, en escenarios 3D con cámara en perspectiva. La lectura es simple como un clásico 2D — izquierda, derecha, arriba — pero la acción tiene la profundidad y el peso de un shooter moderno.',
       about_p2: 'Inspirado en Soldat y Worms Rumble, el foco es el duelo rápido: llegar primero a la munición, ganar altura, leer el movimiento del rival y acertar el tiro en el aire.',
       f_genre: 'Género', f_genre_v: 'Arena shooter multijugador 2D',
       f_platform: 'Plataforma', f_platform_v: 'PC (Windows)',
@@ -171,8 +171,8 @@
       pt_btn: 'Entrar al Discord',
       dl_btn: 'Descargar para Windows', dl_note: 'Si Windows muestra un aviso, haz clic en Más información y luego en Ejecutar de todos modos. El launcher aún no tiene firma.',
       foot_note: 'Juego en desarrollo. Todo el contenido puede cambiar.',
-      foot_rights: '© 2026 Gun Frenzy', foot_updates: 'Novedades', foot_discord: 'Discord',
-      up_title: 'Novedades — Gun Frenzy', up_h1: 'Qué cambió en la arena',
+      foot_rights: '© 2026 FRAGVOLT', foot_updates: 'Novedades', foot_discord: 'Discord',
+      up_title: 'Novedades — FRAGVOLT', up_h1: 'Qué cambió en la arena',
       up_intro: 'Qué se agregó y corrigió, en lenguaje simple. ¿Quieres probar antes que nadie?',
       up_builds: 'Últimas builds', up_log: 'Diario de desarrollo', up_validation: 'Validación:',
       up_note: 'Aquí solo aparecen las actualizaciones más recientes. Los detalles técnicos quedan con el equipo.', up_empty: 'Aún no hay actualizaciones. Vuelve pronto.',
@@ -180,8 +180,8 @@
     },
 
     fr: {
-      meta_title: 'Gun Frenzy — jeu de tir en arène 2D multijoueur',
-      meta_desc: 'Gun Frenzy est un jeu de tir en arène 2D multijoueur : déplacements explosifs, vrais projectiles et parties rapides. En développement sur Unreal Engine 5.8.',
+      meta_title: 'FRAGVOLT — jeu de tir en arène 2D multijoueur',
+      meta_desc: 'FRAGVOLT est un jeu de tir en arène 2D multijoueur : déplacements explosifs, vrais projectiles et parties rapides. En développement sur Unreal Engine 5.8.',
       lang_aria: 'Langue',
       nav_gameplay: 'Gameplay',
       hero_kicker: 'En développement · PC',
@@ -194,11 +194,11 @@
       pt_btn: 'Rejoindre Discord',
       dl_btn: 'Télécharger pour Windows',
       foot_note: 'Jeu en développement. Tout le contenu peut encore changer.',
-      foot_rights: '© 2026 Gun Frenzy', foot_discord: 'Discord'
+      foot_rights: '© 2026 FRAGVOLT', foot_discord: 'Discord'
     },
     de: {
-      meta_title: 'Gun Frenzy — 2D-Multiplayer-Arena-Shooter',
-      meta_desc: 'Gun Frenzy ist ein 2D-Multiplayer-Arena-Shooter mit explosiver Bewegung, echten Projektilen und schnellen Matches. In Entwicklung mit Unreal Engine 5.8.',
+      meta_title: 'FRAGVOLT — 2D-Multiplayer-Arena-Shooter',
+      meta_desc: 'FRAGVOLT ist ein 2D-Multiplayer-Arena-Shooter mit explosiver Bewegung, echten Projektilen und schnellen Matches. In Entwicklung mit Unreal Engine 5.8.',
       lang_aria: 'Sprache',
       nav_gameplay: 'Gameplay',
       hero_kicker: 'In Entwicklung · PC',
@@ -211,11 +211,11 @@
       pt_btn: 'Discord beitreten',
       dl_btn: 'Für Windows herunterladen',
       foot_note: 'Spiel in Entwicklung. Alle Inhalte können sich noch ändern.',
-      foot_rights: '© 2026 Gun Frenzy', foot_discord: 'Discord'
+      foot_rights: '© 2026 FRAGVOLT', foot_discord: 'Discord'
     },
     zh: {
-      meta_title: 'Gun Frenzy — 2D 多人竞技射击游戏',
-      meta_desc: 'Gun Frenzy 是一款 2D 多人竞技射击游戏，拥有爆炸性的移动、真实弹道射击和快节奏对局。使用虚幻引擎 5.8 开发中。',
+      meta_title: 'FRAGVOLT — 2D 多人竞技射击游戏',
+      meta_desc: 'FRAGVOLT 是一款 2D 多人竞技射击游戏，拥有爆炸性的移动、真实弹道射击和快节奏对局。使用虚幻引擎 5.8 开发中。',
       lang_aria: '语言',
       nav_gameplay: '游戏画面', nav_updates: '更新',
       hero_kicker: '开发中 · PC',
@@ -228,8 +228,8 @@
       pt_btn: '加入 Discord',
       dl_btn: '下载 Windows 版', dl_note: '如果 Windows 显示警告，请点击“更多信息”，然后点击“仍要运行”。启动器尚未签名。',
       foot_note: '游戏开发中。所有内容可能会有变动。',
-      foot_rights: '© 2026 Gun Frenzy', foot_updates: '更新', foot_discord: 'Discord',
-      up_title: '更新 — Gun Frenzy', up_h1: '竞技场有哪些变化',
+      foot_rights: '© 2026 FRAGVOLT', foot_updates: '更新', foot_discord: 'Discord',
+      up_title: '更新 — FRAGVOLT', up_h1: '竞技场有哪些变化',
       up_intro: '新增和修复的内容，用简单的语言说明。想抢先测试吗？',
       up_builds: '最新版本', up_log: '开发日志', up_validation: '验证：',
       up_note: '这里只列出最新的更新。技术细节由开发团队保留。', up_empty: '暂无更新，请稍后再来。',
@@ -237,8 +237,8 @@
     },
 
     ja: {
-      meta_title: 'Gun Frenzy — 2D マルチプレイヤー アリーナシューター',
-      meta_desc: 'Gun Frenzy は、爆発的な機動力、リアルな弾道の銃撃戦、スピーディーな試合が楽しめる 2D マルチプレイヤー アリーナシューターです。Unreal Engine 5.8 で開発中。',
+      meta_title: 'FRAGVOLT — 2D マルチプレイヤー アリーナシューター',
+      meta_desc: 'FRAGVOLT は、爆発的な機動力、リアルな弾道の銃撃戦、スピーディーな試合が楽しめる 2D マルチプレイヤー アリーナシューターです。Unreal Engine 5.8 で開発中。',
       lang_aria: '言語',
       nav_gameplay: 'ゲームプレイ', nav_updates: 'アップデート',
       hero_kicker: '開発中 · PC',
@@ -251,8 +251,8 @@
       pt_btn: 'Discord に参加',
       dl_btn: 'Windows 版をダウンロード', dl_note: 'Windows に警告が表示された場合は「詳細情報」→「実行」をクリックしてください。ランチャーはまだ署名されていません。',
       foot_note: 'ゲームは開発中です。内容は変更される場合があります。',
-      foot_rights: '© 2026 Gun Frenzy', foot_updates: 'アップデート', foot_discord: 'Discord',
-      up_title: 'アップデート — Gun Frenzy', up_h1: 'アリーナの変更点',
+      foot_rights: '© 2026 FRAGVOLT', foot_updates: 'アップデート', foot_discord: 'Discord',
+      up_title: 'アップデート — FRAGVOLT', up_h1: 'アリーナの変更点',
       up_intro: '追加・修正された内容をわかりやすく紹介します。いち早くテストしたい方は',
       up_builds: '最新ビルド', up_log: '開発ログ', up_validation: '検証：',
       up_note: 'ここには最新のアップデートのみ掲載しています。技術的な詳細は開発チームが管理しています。', up_empty: 'まだアップデートはありません。また後でチェックしてください。',
